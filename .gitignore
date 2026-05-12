@@ -1,0 +1,30 @@
+# --- DADOS (Obrigatório para o seu caso) ---
+# Ignora as bases brutas da ANP e o arquivo de saída limpo
+# Isso evita o erro de limite de 100MB do GitHub
+dados/*.csv
+dados/*.parquet
+dados/*.xlsx
+
+# --- PYTHON ---
+# Ignora arquivos temporários que o Python cria ao rodar os scripts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- AMBIENTES VIRTUAIS ---
+# Ignora a pasta onde as bibliotecas (pandas, duckdb) ficam instaladas
+venv/
+.venv/
+env/
+bin/
+lib/
+
+# --- VS CODE ---
+# Ignora as configurações personalizadas do seu editor
+.vscode/
+
+# --- SISTEMA ---
+# Arquivos inúteis que o Windows e Mac criam nas pastas
+Thumbs.db
+.DS_Store
